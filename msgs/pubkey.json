@@ -1,0 +1,10 @@
+{
+ "kty": "RSA",
+ "n": "pZ3BX2-acdtV7cKkLwNxJTROLr-z6qg8KJtAP6WRCXaK2nIQE3l-_kbFlGtEFaXLSMu9hyre4DsNK74y487QwC0aAsMud_OqcFUiovyjiGIVVRPXEj2P-FsgHSV7PwQDlGeg76BAS55SB7OcslPj84xDSpaKcmT0Cp3kv9SPJEcqih14eIGllMCO2C6_0AjVIOADm9HT9XNzFLRL-xTSBRNt6UAXwEDGfoOGnlnigRKvyJg1PGehtOBLvj169arpIBBIY_Vsqc1Q0VjRa4symyI26tcRNin5mOe4hdPESBEaQnGbXzHthghcDlPKUj2kW2JqB4iQ4ZznLljA5UKnhQ",
+ "e": "AQAB",
+ "alg": "RSA-OAEP-256",
+ "ext": true,
+ "key_ops": [
+  "encrypt"
+ ]
+}
